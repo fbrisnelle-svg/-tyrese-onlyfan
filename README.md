@@ -1,4 +1,5 @@
-# -tyrese-onlyfan<!DOCTYPE html>
+    
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -203,4 +204,4 @@ function startChaos() {
 </script>
 
 </body>
-</html>
+</html>/upload/main/
